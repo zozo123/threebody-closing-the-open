@@ -31,12 +31,12 @@
         "workflow": ".github/workflows/active-learning.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 42,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/active-learning.yml"
       },
       {
@@ -76,12 +76,12 @@
         "workflow": ".github/workflows/adversarial-connectivity-edges.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 62,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/adversarial-connectivity-edges.yml"
       },
       {
@@ -184,12 +184,12 @@
         "workflow": ".github/workflows/ci.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 28,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/ci.yml"
       },
       {
@@ -202,12 +202,12 @@
         "workflow": ".github/workflows/ci.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 49,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/ci.yml"
       },
       {
@@ -229,12 +229,12 @@
         "workflow": ".github/workflows/ci.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 73,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/ci.yml"
       },
       {
@@ -247,12 +247,12 @@
         "workflow": ".github/workflows/claim-assurance.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 24,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/claim-assurance.yml"
       },
       {
@@ -283,12 +283,12 @@
         "workflow": ".github/workflows/connectivity-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 54,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/connectivity-audit.yml"
       },
       {
@@ -310,12 +310,12 @@
         "workflow": ".github/workflows/continuous-event-witness.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 29,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/continuous-event-witness.yml"
       },
       {
@@ -337,12 +337,12 @@
         "workflow": ".github/workflows/critical-graph-assembly.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 57,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/critical-graph-assembly.yml"
       },
       {
@@ -364,12 +364,12 @@
         "workflow": ".github/workflows/critical-manifold-screen.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 40,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/critical-manifold-screen.yml"
       },
       {
@@ -418,12 +418,12 @@
         "workflow": ".github/workflows/discovery-gate.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 34,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/discovery-gate.yml"
       },
       {
@@ -445,12 +445,12 @@
         "workflow": ".github/workflows/discovery-release.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 50,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/discovery-release.yml"
       },
       {
@@ -508,12 +508,12 @@
         "workflow": ".github/workflows/floquet-vertex-search.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 30,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/floquet-vertex-search.yml"
       },
       {
@@ -535,12 +535,12 @@
         "workflow": ".github/workflows/full-critical-root-localization.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 41,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/full-critical-root-localization.yml"
       },
       {
@@ -562,12 +562,12 @@
         "workflow": ".github/workflows/full-critical-root-localization.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 89,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/full-critical-root-localization.yml"
       },
       {
@@ -670,12 +670,12 @@
         "workflow": ".github/workflows/full-critical-root-localization.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 326,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/full-critical-root-localization.yml"
       },
       {
@@ -715,12 +715,12 @@
         "workflow": ".github/workflows/full-domain-critical-sweep.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 74,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/full-domain-critical-sweep.yml"
       },
       {
@@ -733,12 +733,12 @@
         "workflow": ".github/workflows/full-domain-critical-sweep.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 155,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/full-domain-critical-sweep.yml"
       },
       {
@@ -760,12 +760,12 @@
         "workflow": ".github/workflows/full-domain-critical-sweep.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 226,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/full-domain-critical-sweep.yml"
       },
       {
@@ -814,12 +814,12 @@
         "workflow": ".github/workflows/generic-bridge.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 47,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/generic-bridge.yml"
       },
       {
@@ -859,12 +859,12 @@
         "workflow": ".github/workflows/generic-connectivity-edges.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 62,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/generic-connectivity-edges.yml"
       },
       {
@@ -904,12 +904,12 @@
         "workflow": ".github/workflows/global-event-network.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 45,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/global-event-network.yml"
       },
       {
@@ -949,12 +949,12 @@
         "workflow": ".github/workflows/global-mixed-vertex-search.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 51,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/global-mixed-vertex-search.yml"
       },
       {
@@ -976,12 +976,12 @@
         "workflow": ".github/workflows/graph-semantics.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 26,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/graph-semantics.yml"
       },
       {
@@ -994,12 +994,12 @@
         "workflow": ".github/workflows/headline-mixed-germs.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 84,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/headline-mixed-germs.yml"
       },
       {
@@ -1111,12 +1111,12 @@
         "workflow": ".github/workflows/jax-diffrax-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 29,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/jax-diffrax-audit.yml"
       },
       {
@@ -1453,12 +1453,12 @@
         "workflow": ".github/workflows/julia-remainder-cells.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 72,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/julia-remainder-cells.yml"
       },
       {
@@ -1534,12 +1534,12 @@
         "workflow": ".github/workflows/julia-tip-extension-ladder.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 43,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/julia-tip-extension-ladder.yml"
       },
       {
@@ -1714,12 +1714,12 @@
         "workflow": ".github/workflows/junction-organizer-continuation.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 77,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/junction-organizer-continuation.yml"
       },
       {
@@ -1768,12 +1768,12 @@
         "workflow": ".github/workflows/label-invisible-continuation.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 48,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/label-invisible-continuation.yml"
       },
       {
@@ -1849,12 +1849,12 @@
         "workflow": ".github/workflows/lower-plus-one-branch-probe.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 51,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/lower-plus-one-branch-probe.yml"
       },
       {
@@ -1894,12 +1894,12 @@
         "workflow": ".github/workflows/lower-plus-one-daughter-continuation.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 75,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/lower-plus-one-daughter-continuation.yml"
       },
       {
@@ -1921,12 +1921,12 @@
         "workflow": ".github/workflows/lower-plus-one-daughter-long.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 43,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/lower-plus-one-daughter-long.yml"
       },
       {
@@ -1948,12 +1948,12 @@
         "workflow": ".github/workflows/mutation-suite.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 62,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/mutation-suite.yml"
       },
       {
@@ -1975,12 +1975,12 @@
         "workflow": ".github/workflows/mutation-suite.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 108,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/mutation-suite.yml"
       },
       {
@@ -2002,12 +2002,12 @@
         "workflow": ".github/workflows/numeric-serialization.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 25,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/numeric-serialization.yml"
       },
       {
@@ -2056,12 +2056,12 @@
         "workflow": ".github/workflows/physical-sp4-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 47,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/physical-sp4-audit.yml"
       },
       {
@@ -2110,12 +2110,12 @@
         "workflow": ".github/workflows/rank-event-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 34,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/rank-event-audit.yml"
       },
       {
@@ -2128,12 +2128,12 @@
         "workflow": ".github/workflows/rank-event-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 58,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/rank-event-audit.yml"
       },
       {
@@ -2155,12 +2155,12 @@
         "workflow": ".github/workflows/rank-event-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 94,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/rank-event-audit.yml"
       },
       {
@@ -2200,12 +2200,12 @@
         "workflow": ".github/workflows/refined-shooting-rank.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 43,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/refined-shooting-rank.yml"
       },
       {
@@ -2227,12 +2227,12 @@
         "workflow": ".github/workflows/release.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 45,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/release.yml"
       },
       {
@@ -2254,12 +2254,12 @@
         "workflow": ".github/workflows/resolve-sampled-endpoints.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 35,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/resolve-sampled-endpoints.yml"
       },
       {
@@ -2326,12 +2326,12 @@
         "workflow": ".github/workflows/secondary-minus-fold-geometry.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 65,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/secondary-minus-fold-geometry.yml"
       },
       {
@@ -2452,12 +2452,12 @@
         "workflow": ".github/workflows/secondary-right-mixed-organizer.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 58,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/secondary-right-mixed-organizer.yml"
       },
       {
@@ -2524,12 +2524,12 @@
         "workflow": ".github/workflows/secondary-right-mixed-organizer.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 154,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/secondary-right-mixed-organizer.yml"
       },
       {
@@ -2569,12 +2569,12 @@
         "workflow": ".github/workflows/shooting-jacobian-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 45,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/shooting-jacobian-audit.yml"
       },
       {
@@ -2596,12 +2596,12 @@
         "workflow": ".github/workflows/sign-topology-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 60,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/sign-topology-audit.yml"
       },
       {
@@ -2623,12 +2623,12 @@
         "workflow": ".github/workflows/sign-topology-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 90,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/sign-topology-audit.yml"
       },
       {
@@ -2659,12 +2659,12 @@
         "workflow": ".github/workflows/sign-topology-audit.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 147,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/sign-topology-audit.yml"
       },
       {
@@ -2695,12 +2695,12 @@
         "workflow": ".github/workflows/stability-neck-scan.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 70,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/stability-neck-scan.yml"
       },
       {
@@ -2785,12 +2785,12 @@
         "workflow": ".github/workflows/uv-lock.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 23,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/uv-lock.yml"
       },
       {
@@ -2803,12 +2803,12 @@
         "workflow": ".github/workflows/v1-gate-closure.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 72,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/v1-gate-closure.yml"
       },
       {
@@ -2965,12 +2965,12 @@
         "workflow": ".github/workflows/workflow-integrity.yml"
       },
       {
-        "commit": "20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "commit": "1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "immutable": true,
         "line": 26,
         "local": false,
         "repository": "astral-sh/setup-uv",
-        "uses": "astral-sh/setup-uv@20cfd1bf945f4377ade1205e4dbc17946fc9a30d",
+        "uses": "astral-sh/setup-uv@1db35dd8eee11c5894872e0b383ae6c406cf738d",
         "workflow": ".github/workflows/workflow-integrity.yml"
       }
     ]
@@ -3003,7 +3003,7 @@
       "sha256": "85145b9e1b5c1034c80efa17ecd07eb679e523a572b9216b97a36b94bc474284"
     }
   ],
-  "manifest_sha256": "731baa2291a80e6c37c5e4acc083017e7d826be298c908a84c883074d5fc5b4b",
+  "manifest_sha256": "d8f1b557eacce1d06e9fd68c0036f690a0602f0aff983ee93b27b34c6bd0522b",
   "runner_selectors": {
     "ubuntu-latest": 109
   },
