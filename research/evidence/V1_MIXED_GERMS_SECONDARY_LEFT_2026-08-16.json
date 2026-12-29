@@ -1,6 +1,6 @@
 {
   "schema": "atlas.v1.mixed-germs/1",
-  "claim_status": "four canonical-centered float64 pseudo-arclength germs; organizer truth is supplied by the independently reproduced canonical artifact",
+  "claim_status": "four canonical-centered mpmath-corrected pseudo-arclength germs; organizer truth is supplied by the independently reproduced canonical artifact",
   "passed": true,
   "mixed_node": "mixed_secondary_left",
   "canonical_masses": [
@@ -9,11 +9,11 @@
     1.0
   ],
   "float64_center_masses": [
-    0.9967681995013272,
-    0.9560193602432513,
+    0.9967681995217997,
+    0.9560193601507593,
     1.0
   ],
-  "center_shift_from_canonical": 9.473065202825018e-11,
+  "center_shift_from_canonical": 0.0,
   "center_seed_source": "direct_mixed_vertex_retry",
   "center_seed_independent_of_canonical": true,
   "center_residual_closure_scale": 1e-06,
@@ -26,6 +26,10 @@
     "max_canonical_distance": 0.008
   },
   "signed_arclength_step": 0.003,
+  "gate_evaluator": {
+    "method": "mpmath extrapolated Verlet",
+    "dps": 55
+  },
   "source_roots": "research/evidence/V1_HYBRID_CRITICAL_ROOTS_2026-08-15.json",
   "source_roots_sha256": "7af919e07761307cf58d812700beddcb1bbed1bda60743261e63021ce234fbf9",
   "screen": "research/evidence/V1_MIXED_DIRECT_RETRY_SECONDARY_LEFT_2026-08-16.json",
@@ -34,18 +38,18 @@
   "canonical_sha256": "2a46962601f67a8724511c6e58656dec8621076a08d7c6aaa2a897947758610b",
   "directional_audit": {
     "plus_one": {
-      "mass_displacement_dot_product": -4.982794725890729e-07,
+      "mass_displacement_dot_product": -4.982796461178768e-07,
       "canonical_distances": [
-        0.0007058842737891468,
-        0.0007058941635899367
+        0.0007058845915348847,
+        0.0007058940916834819
       ],
       "opposite_mass_directions": true
     },
     "minus_one": {
-      "mass_displacement_dot_product": -3.0851248675884135e-06,
+      "mass_displacement_dot_product": -3.0851218970678533e-06,
       "canonical_distances": [
-        0.0017592358081419865,
-        0.0017537933176017624
+        0.0017592348441680923,
+        0.0017537925897789938
       ],
       "opposite_mass_directions": true
     }
@@ -58,29 +62,29 @@
       "status": "traced",
       "ends_on": "mixed_secondary_left",
       "masses": [
-        0.9962703415252936,
-        0.9555189503675668,
+        0.9962703413168023,
+        0.955518950054655,
         1.0
       ],
-      "x1": -0.3511237110364613,
-      "v1": 1.2659794760038399,
-      "v2": 0.4627704889636925,
-      "period": 7.419500899335296,
-      "closure": 2.0135084412526885e-12,
-      "event": -9.213252383233339e-10,
-      "arclength_residual": -1.3242848203116952e-09,
+      "x1": -0.35112371066895653,
+      "v1": 1.2659794770216153,
+      "v2": 0.4627704889009905,
+      "period": 7.419500896557053,
+      "closure": 2.090754286605559e-14,
+      "event": 1.1626457262875895e-11,
+      "arclength_residual": -2.0268506998443683e-17,
       "scaled_tangent": [
-        0.7228100695297424,
-        0.5677610197637611,
-        -0.1538358056890926,
-        -0.2708640619873297,
-        -0.16641581432162575,
-        -0.1745451499715907
+        0.7228137727532705,
+        0.567759375300263,
+        -0.15381503500571347,
+        -0.2708612377579882,
+        -0.1664089172897201,
+        -0.17456442595701877
       ],
       "signed_arclength_step": 0.003,
       "source_cell_id": 396,
       "canonical_bound": true,
-      "canonical_distance": 0.0007058842226596463,
+      "canonical_distance": 0.0007058845915348847,
       "canonical_bracketed": true
     },
     {
@@ -90,29 +94,29 @@
       "status": "traced",
       "ends_on": "mixed_secondary_left",
       "masses": [
-        0.9972657222169908,
-        0.9565201173875728,
+        0.9972657221793582,
+        0.9565201172514475,
         1.0
       ],
-      "x1": -0.35264931281845935,
-      "v1": 1.2616720062562667,
-      "v2": 0.46319809839723836,
-      "period": 7.431566201091244,
-      "closure": 1.4151269845301285e-12,
-      "event": -1.120348258609738e-10,
-      "arclength_residual": -3.0905827674573287e-10,
+      "x1": -0.3526493127146189,
+      "v1": 1.2616720065261398,
+      "v2": 0.4631980984068927,
+      "period": 7.431566200392547,
+      "closure": 4.6779053465808857e-14,
+      "event": 2.4878846349122074e-11,
+      "arclength_residual": -1.3163728501547765e-16,
       "scaled_tangent": [
-        0.7228100695297424,
-        0.5677610197637611,
-        -0.1538358056890926,
-        -0.2708640619873297,
-        -0.16641581432162575,
-        -0.1745451499715907
+        0.7228137727532705,
+        0.567759375300263,
+        -0.15381503500571347,
+        -0.2708612377579882,
+        -0.1664089172897201,
+        -0.17456442595701877
       ],
       "signed_arclength_step": -0.003,
       "source_cell_id": 396,
       "canonical_bound": true,
-      "canonical_distance": 0.0007058942147739553,
+      "canonical_distance": 0.0007058940916834819,
       "canonical_bracketed": true
     },
     {
@@ -122,29 +126,29 @@
       "status": "traced",
       "ends_on": "mixed_secondary_left",
       "masses": [
-        0.9969854603376225,
-        0.954273591542174,
+        0.9969854602352857,
+        0.9542735924058084,
         1.0
       ],
-      "x1": -0.35129070766910636,
-      "v1": 1.2650596703410628,
-      "v2": 0.46359263953420615,
-      "period": 7.4232773502291005,
-      "closure": 2.64094736075622e-12,
-      "event": 1.1278871170361526e-09,
-      "arclength_residual": -3.352083841909006e-10,
+      "x1": -0.35129070797284295,
+      "v1": 1.2650596697015368,
+      "v2": 0.46359263923724947,
+      "period": 7.423277351415291,
+      "closure": 2.5989511765863096e-14,
+      "event": 8.931623366044453e-12,
+      "arclength_residual": -3.5678560883881896e-17,
       "scaled_tangent": [
-        0.5790602434829365,
-        0.340454023654291,
-        0.40809028476116094,
-        -0.11469056948827516,
-        0.052122281457481795,
-        -0.6052866698720223
+        0.5790533657640659,
+        0.34044722291458834,
+        0.40809982284771923,
+        -0.11468626339372308,
+        0.052127233787175334,
+        -0.6052910333758418
       ],
       "signed_arclength_step": 0.003,
       "source_cell_id": 392,
       "canonical_bound": true,
-      "canonical_distance": 0.0017592357138297076,
+      "canonical_distance": 0.0017592348441680923,
       "canonical_bracketed": true
     },
     {
@@ -154,30 +158,32 @@
       "status": "traced",
       "ends_on": "mixed_secondary_left",
       "masses": [
-        0.9965719856946319,
-        0.9577621428294986,
+        0.9965719857858858,
+        0.9577621420125545,
         1.0
       ],
-      "x1": -0.3524866459086182,
-      "v1": 1.2625686315833642,
-      "v2": 0.46239077006092255,
-      "period": 7.427888739250969,
-      "closure": 1.3312809301703442e-12,
-      "event": -1.7252332895623113e-10,
-      "arclength_residual": 4.5090591222095495e-11,
+      "x1": -0.35248664562986903,
+      "v1": 1.2625686321632408,
+      "v2": 0.4623907703390702,
+      "period": 7.427888738159362,
+      "closure": 4.913306386109565e-14,
+      "event": -1.4651216938826052e-11,
+      "arclength_residual": 2.5779967075742202e-17,
       "scaled_tangent": [
-        0.5790602434829365,
-        0.340454023654291,
-        0.40809028476116094,
-        -0.11469056948827516,
-        0.052122281457481795,
-        -0.6052866698720223
+        0.5790533657640659,
+        0.34044722291458834,
+        0.40809982284771923,
+        -0.11468626339372308,
+        0.052127233787175334,
+        -0.6052910333758418
       ],
       "signed_arclength_step": -0.003,
       "source_cell_id": 392,
       "canonical_bound": true,
-      "canonical_distance": 0.0017537934118035477,
+      "canonical_distance": 0.0017537925897789938,
       "canonical_bracketed": true
     }
-  ]
+  ],
+  "source_refinements": "research/evidence/V1_MIXED_REFINED_ROOTS_2026-12-29.json",
+  "source_refinements_sha256": "e9b891fe5a7ed0a87b06fcf7826d60109b912ea13aa8b6b4d068df1f08ec1949"
 }

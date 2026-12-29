@@ -596,6 +596,18 @@ def _default_scales(y: Array) -> Array:
     return np.maximum(np.abs(y), floors)
 
 
+def critical_predictor(yp: Array, yc: Array, normalized_step: float) -> tuple[Array, Array, Array]:
+    """Scaled signed secant step shared by the screening and precise correctors."""
+    scales = _default_scales(yc)
+    secant = (yc - yp) / scales
+    snorm = float(np.linalg.norm(secant))
+    if snorm == 0.0:
+        raise ValueError("critical seeds must be distinct in continuation space")
+    tangent = secant / snorm
+    predictor = yc + scales * normalized_step * tangent
+    return predictor, tangent, scales
+
+
 def advance_augmented_critical(
     previous: LocalizedCriticalPoint | AugmentedCriticalPoint,
     current: LocalizedCriticalPoint | AugmentedCriticalPoint,
@@ -615,13 +627,7 @@ def advance_augmented_critical(
     mode = current.event_mode
     yp = previous.vector
     yc = current.vector
-    scales = _default_scales(yc)
-    secant = (yc - yp) / scales
-    snorm = float(np.linalg.norm(secant))
-    if snorm == 0.0:
-        raise ValueError("critical seeds must be distinct in continuation space")
-    tangent = secant / snorm
-    predictor = yc + scales * normalized_step * tangent
+    predictor, tangent, scales = critical_predictor(yp, yc, normalized_step)
 
     # Residual scales target the relative importance of the three constraints.
     closure_scale = 1e-6

@@ -987,7 +987,7 @@
       {
         "commit": "3d3c42e5aac5ba805825da76410c181273ba90b1",
         "immutable": true,
-        "line": 81,
+        "line": 95,
         "local": false,
         "repository": "actions/checkout",
         "uses": "actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1",
@@ -996,7 +996,7 @@
       {
         "commit": "2a39bcff78b189a5800d31cfcf0205c7a3e8381e",
         "immutable": true,
-        "line": 84,
+        "line": 98,
         "local": false,
         "repository": "astral-sh/setup-uv",
         "uses": "astral-sh/setup-uv@2a39bcff78b189a5800d31cfcf0205c7a3e8381e",
@@ -1005,7 +1005,7 @@
       {
         "commit": "cf430e030ddbb5b0abf93d22962f4752f3646cd9",
         "immutable": true,
-        "line": 237,
+        "line": 268,
         "local": false,
         "repository": "actions/upload-artifact",
         "uses": "actions/upload-artifact@cf430e030ddbb5b0abf93d22962f4752f3646cd9",
@@ -3003,7 +3003,7 @@
       "sha256": "85145b9e1b5c1034c80efa17ecd07eb679e523a572b9216b97a36b94bc474284"
     }
   ],
-  "manifest_sha256": "38dd5a857a356f9bc567e585bfaa02d54d7838d404be4e1375901f36969f8306",
+  "manifest_sha256": "f98efab8900d6443c0a25e23c293b798709f86b3997b6d9b30730673c03cabb8",
   "runner_selectors": {
     "ubuntu-latest": 109
   },

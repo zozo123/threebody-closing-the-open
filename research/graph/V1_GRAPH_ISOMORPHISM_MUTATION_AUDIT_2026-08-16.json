@@ -1,6 +1,6 @@
 {
   "baseline_canonical_sha256": {
-    "evidence_equivalent": "045d480be781aef7250f695d48ac83ee2484fe9f401a1da2b2e9473809f56834",
+    "evidence_equivalent": "47a0be946c4b1267344e476c1d05a8aabeb2d3dda26df724cf7b4a9f0a8df860",
     "mechanism_labeled": "736201813d71f84e6bce011238e667b46ab07ec8c96da3acf758eb80bb14d8c9",
     "oriented": "388fbe48d8b34d730dff3c00b928ef4778954c74fcbab498fcfd8548445293aa",
     "sheet_aware": "b20058c79a0b7e784c35485a06255b80cf6291ab162ac1ff0441bd7232937b09",
@@ -137,11 +137,11 @@
       "passed": true
     },
     {
-      "baseline_sha256": "045d480be781aef7250f695d48ac83ee2484fe9f401a1da2b2e9473809f56834",
+      "baseline_sha256": "47a0be946c4b1267344e476c1d05a8aabeb2d3dda26df724cf7b4a9f0a8df860",
       "equivalent": false,
       "expected_difference": "evidence_changed",
       "level": "evidence_equivalent",
-      "mutated_sha256": "d6c426705eaaa06da2564adf0e6b5bf5f3920a61a61633cb24233016a85fdcc9",
+      "mutated_sha256": "aad2429bc8b8ff55996ac3821fddc748762aa4cee17e069cfc31c90ab1fa49f3",
       "name": "evidence-content-substituted",
       "observed_differences": [
         "evidence_changed"
@@ -168,5 +168,5 @@
   "passed": true,
   "schema": "atlas.graph-isomorphism-mutation-audit.v1",
   "source_graph": "research/evidence/V1_CRITICAL_GRAPH.json",
-  "source_graph_sha256": "c10fd1d4369c911977f08f7abfff02e97ebb63b56d1dad6c02aba8aeed8cf33a"
+  "source_graph_sha256": "d18d579147b2283e44ff4f06a93c81279fec53f22c2e7e48ca44a33cb1c1c88f"
 }
